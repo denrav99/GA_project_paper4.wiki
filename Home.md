@@ -22,9 +22,9 @@ Durian is a south east asian fruit with high economic value to asian countries. 
 * Transcriptome Analysis/Differential expression
 
 ## Projectplan and deadlines
-
-
-
 ![Skärmavbild 2024-03-27 kl  15 07 36](https://github.com/denrav99/GA_project_paper4/assets/143640779/72edf469-87a6-4c8a-af21-ce1631bb4f38)
+
+![Skärmavbild 2024-03-27 kl  15 12 19](https://github.com/denrav99/GA_project_paper4/assets/143640779/48ae3bbb-a450-4b29-8415-190a28cd5fa7)
+
 
 
