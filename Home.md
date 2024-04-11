@@ -5,8 +5,6 @@ What is the aim of the project? What question(s) are answered answer with your r
 Durian is a south east asian fruit with high economic value to asian countries. It is known to have a strong aroma which has made the fruit banned on public transportations. The article aimed at creating a genome assembly of the durian fruit and annotating it to potentially find the genes responsible for the aroma. Despite the fruit having such high economical and agricultural importance it has not been sequenced before and research is needed to gain knowledge about the genetic makeup of the fruit to safeguard the genetic diversity and ensure its sustainable cultivation in economical challenges. For this aim a genome assembly was done for the doran fruit. This project will be aimed at recreating the experiments conducted by Bin Tean et al.[1] for a subset of the genome (one chromosome). This subset will be chromosome 6. 
 
 ## The specific research questions for this project will be the following:
-* What is the genetic structure and diversity of the Durio Zibethinus genome?
-* How does the durian genome compare to other related plant species?
 * What are the molecular mechanisms underlying aroma production and fruit ripening in durian?
 * Are there specific gene families or pathways associated with key agronomic traits in durian?
 
