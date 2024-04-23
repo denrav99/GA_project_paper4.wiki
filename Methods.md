@@ -1,1 +1,32 @@
 ### FastQC
+To view the quality of the raw sequencing data FastQC was used. The quality of both Illumina reads (DNA and RNA) was checked.
+
+Input: raw sequencing read files.
+
+Output: html report files. 
+
+Result for FastQC of Illumina RNA-reads. Here we can see that the quality of the reads is poor and trimming of the reads is necessary. 
+![Skärmavbild 2024-04-23 kl  21 11 16](https://github.com/denrav99/GA_project_paper4/assets/143640779/e2657053-471d-40dd-a6ac-fae7f19472da)
+
+Result for FastQC of Illumina DNA-reads (SRR6058604_scaffold_06.1P.fastq.gz). The quality of the DNA-reads seem to be satisfactory. 
+![Skärmavbild 2024-04-23 kl  21 15 36](https://github.com/denrav99/GA_project_paper4/assets/143640779/0978dd8b-8d5f-425b-ab82-b95200bbcabf)
+
+Result for FastQC of Illumina DNA-reads (SRR6058604_scaffold_06.2P.fastq.gz).
+![Skärmavbild 2024-04-23 kl  21 17 44](https://github.com/denrav99/GA_project_paper4/assets/143640779/9f03060e-1919-4e7b-bfb2-aaf8bb0f95ca)
+
+### Trimmomatic
+
+FastQC of the Illumina RNA-reads show that the quality of the reads was less than satisfactory. Trimmomatic was therefore used to remove adapters and low quality reads. Trimmomatic was only performed on one untrimmed sample and the rest of the samples had trimmed data provided.
+
+Input: Fastq file of untrimmed raw Illumina RNA-reads.
+
+Output: Fastq file of Illumina RNA-reads trimmed of adapters, reads shorter than 36bp and reads with mean quality below 14 in a 4bp sliding window. 
+
+After trimmomatic was performed, the quality of the trimmed RNA-reads was checked using FastQC once again. 
+
+Result of FastQC on trimmed Illumina RNA-reads. Here we can see that the poor quality reads have been removed successfully. 
+![Skärmavbild 2024-04-23 kl  21 17 44](https://github.com/denrav99/GA_project_paper4/assets/143640779/6e1ee1c0-d934-4088-a9fd-47c487a9e459)
+
+### Genome assembly
+To assemble the PacBio DNA sequencing reads, the software Flye was used initially. 
+
