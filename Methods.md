@@ -1,4 +1,7 @@
-### FastQC
+### Preprocessing
+
+* FastQC
+
 To view the quality of the raw sequencing data FastQC was used. The quality of both Illumina reads (DNA and RNA) was checked.
 
 Input: raw sequencing read files.
@@ -14,7 +17,7 @@ Result for FastQC of Illumina DNA-reads (SRR6058604_scaffold_06.1P.fastq.gz). Th
 Result for FastQC of Illumina DNA-reads (SRR6058604_scaffold_06.2P.fastq.gz).
 ![Skärmavbild 2024-04-23 kl  21 17 44](https://github.com/denrav99/GA_project_paper4/assets/143640779/9f03060e-1919-4e7b-bfb2-aaf8bb0f95ca)
 
-### Trimmomatic
+* Trimmomatic
 
 FastQC of the Illumina RNA-reads show that the quality of the reads was less than satisfactory. Trimmomatic was therefore used to remove adapters and low quality reads. Trimmomatic was only performed on one untrimmed sample and the rest of the samples had trimmed data provided.
 
@@ -63,6 +66,7 @@ Quast report following Pilon correction and repeatmasker.
 ### Structural and Functional annotation
 
 * STAR RNAseq alignment
+
 STAR was used to align the Illumina RNA-reads to the assembly. 
 
 Input: Fasta file with masked assembly along with all 8 Illumina RNAseq Fastq files.
@@ -73,6 +77,11 @@ Samtools flagstat was then used to see how many of the RNA reads got mapped to t
 
 * BRAKER
 
+BRAKER is a combination of GeneMark-ET and AUGUSTUS that uses DNAseq and RNAseq data to generate a full structural annotation.
+
+Input: Fasta file with masked assembly along with the bam files produced by STAR containing the mapped RNAseq reads. 
+
+Output: gff file containing the structural annotation.
 
 
 
