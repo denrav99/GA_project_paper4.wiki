@@ -48,11 +48,11 @@ To further increase the quality of the assembly, Pilon was used to correct the a
 
 Input: Fasta file containing the assembled PacBio reads, as well as the Illumina DNA-reads.
 
-Output: Default ouptput from BWA is a SAM file containing the mapped Illumina DNA-reads but this was converted to a BAM file by piping the output to samtools view. 
+Output: Default ouptput from BWA is a SAM file containing the mapped Illumina DNA-reads but this was converted to a BAM file by piping the output to samtools view.
 
-To view how many of the Illumina DNA-reads had mapped to the assembled genome, flagstat was used and it showd that 97% of the reads was successfully mapped to the assembly. 
+To view how many of the Illumina DNA-reads had mapped to the assembled genome, Samtools flagstat was used and it showed that 97% of the reads was successfully mapped to the assembly. 
 
-The resulting BAM-file was then used as input along with the assembled genome to Pilon which resulted in a corrected assembly. Following the Pilon correction repeatmasker was used to mask the repeated regions so that these are not included in downstream analysis. 
+The resulting BAM-file was then sorted and indexed using Samtools sort and Samtools index. The resulting files were used as input along with the assembled genome to Pilon which resulted in a corrected assembly. Following the Pilon correction RepeatMasker was used to mask the repeated regions so that these are not included in downstream analysis. 
 
 To see if the correction of the assembly made a difference in quality, Quast was performed once again. 
 
@@ -62,9 +62,17 @@ Quast report following Pilon correction and repeatmasker.
 
 ### Structural and Functional annotation
 
-* STAR alignment
+* STAR RNAseq alignment
+STAR was used to align the Illumina RNA-reads to the assembly. 
+
+Input: Fasta file with masked assembly along with all 8 Illumina RNAseq Fastq files.
+
+Output: Sorted and indexed bam.bai files containing the mapped, sorted and indexed RNA reads. 
+
+Samtools flagstat was then used to see how many of the RNA reads got mapped to the assembly, this showed that 100% of the reads were mapped to the assembly.
 
 * BRAKER
+
 
 
 
