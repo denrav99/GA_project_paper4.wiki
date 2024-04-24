@@ -85,6 +85,12 @@ Output: gff file containing the structural annotation. This files contains the g
 
 * EggNOG-mapper
 
+BRAKER only showed were the genes were predicted to be and their structure, to see the function of these genes eggNOG-mapper was used. It uses precomputed orthologous groups and phylogenies from the eggNOG database (http://eggnog5.embl.de/) to transfer functional information from fine-grained orthologs only. 
+
+Input: The fastafile generated from gffread along with the gff file from BRAKER.
+
+Output: The expected output was that the functional annotations should be included in a decorated gff file that contained both structural and functional annotations. However the decorated gff file that was created had no annotations at all and the functional annotations could be found in a separate annotations file. 
+
 
 
 
