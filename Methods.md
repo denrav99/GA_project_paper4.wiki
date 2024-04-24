@@ -60,5 +60,11 @@ Quast report following Pilon correction and repeatmasker.
 
 ![Skärmavbild 2024-04-24 kl  19 37 07](https://github.com/denrav99/GA_project_paper4/assets/143640779/8c725308-222b-4fe6-9d58-42f2450f1ce6)
 
-### 
+### Structural and Functional annotation
+
+* STAR alignment
+
+* BRAKER
+
+
 
