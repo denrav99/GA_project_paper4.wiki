@@ -34,10 +34,10 @@ Input: Fastq-files with raw PacBio DNA-reads.
 
 Output: Fasta files of assembled genome. 
 
-To assess the quality of the resulting assembly from Flye, Quast was used to create a quality report. The report showed that the total length of the assembled genome was 34.7Mb, this result is reasonable since in the assembly performed in the paper, scaffold 6 had a length of 26.6Mb. This combined with the fact that the number of contigs was not too high resulted in the decision to keep the assembly. 
+To assess the quality of the resulting assembly from Flye, Quast was used to create a quality report. The report showed that the total length of the assembled genome was 34.7Mb, this result is reasonable since in the assembly performed in the experiment by Bin Tean et al. scaffold 6 had a length of 26.6Mb. This combined with the fact that the number of contigs was not too high resulted in the decision to keep the assembly. 
 
 Initial Quast report.
 ![Skärmavbild 2024-04-24 kl  19 19 53](https://github.com/denrav99/GA_project_paper4/assets/143640779/aa487744-7bb7-4130-8a77-f49928b56c34)
 
-
+To further increase the quality of the assembly, Pilon was used to correct the assembly with the Illumina short DNA-reads. Prior to running Pilon the Illumina DNA-reads was aligned to the assembly using the aligner BWA. 
 ***
