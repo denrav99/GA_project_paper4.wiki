@@ -41,4 +41,12 @@ Initial Quast report.
 ![Skärmavbild 2024-04-24 kl  19 19 53](https://github.com/denrav99/GA_project_paper4/assets/143640779/aa487744-7bb7-4130-8a77-f49928b56c34)
 
 To further increase the quality of the assembly, Pilon was used to correct the assembly with the Illumina short DNA-reads. Prior to running Pilon the Illumina DNA-reads was aligned to the assembly using the aligner BWA. 
+
+Input: Fasta file containing the assembled PacBio reads, as well as the Illumina DNA-reads.
+
+Output: Default ouptput from BWA is a SAM file containing the mapped Illumina DNA-reads but this was converted to a BAM file by piping the output to samtools view. 
+
+To view how many of the Illumina DNA-reads had mapped to the assembled genome, flagstat was used and it showd that 97% of the reads was successfully mapped to the assembly. 
+
+The resulting BAM-file was then used as input along with the assembled genome to Pilon which resulted in a corrected assembly. To see if the correction made a difference in quality, Quast was performed once again. 
 ***
