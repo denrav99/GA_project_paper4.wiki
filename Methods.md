@@ -81,7 +81,10 @@ BRAKER is a combination of GeneMark-ET and AUGUSTUS that uses DNAseq and RNAseq 
 
 Input: Fasta file with masked assembly along with the bam files produced by STAR containing the mapped RNAseq reads. 
 
-Output: gff file containing the structural annotation.
+Output: gff file containing the structural annotation. This files contains the gene predictions, their start and stop positions, their structure as well as the coding sequences. The coding sequences were extracted from the gff file into a fasta file using gffread. 
+
+* EggNOG-mapper
+
 
 
 
