@@ -38,7 +38,7 @@ I will be storing my data in the following way. Each process step has its own di
     ├── metadata
     └── raw_data
 
-## References
+## Citations
 
 [1]. Teh, B. T., Lim, K., Yong, C. H., Ng, C. C. Y., Rao, S. R., Rajasegaran, V., Lim, W. K., Ong, C. K., Chan, K., Cheng, V. K. Y., Soh, P. S., Swarup, S., Rozen, S. G., Nagarajan, N., & Tan, P. (2017). The draft genome of tropical fruit durian (Durio zibethinus). Nature genetics, 49, 1633–1641. https://doi.org/10.1038/ng.3972
 
