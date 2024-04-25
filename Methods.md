@@ -89,7 +89,7 @@ BRAKER only showed were the genes were predicted to be and their structure, to s
 
 Input: The fastafile generated from gffread along with the gff file from BRAKER.
 
-Output: The expected output was that the functional annotations should be included in a decorated gff file that contained both structural and functional annotations. However the decorated gff file that was created had no annotations at all and the functional annotations could be found in a separate annotations file. 
+Output: The expected output was that the functional annotations should be included in a decorated gff file that contained both structural and functional annotations. However the decorated gff file that was created had no annotations at all and the functional annotations could be found in a separate annotations file. For this reason a I wrote a bash script that modified the original gff file so that all commented lines were ignored and the remaining lines, being only the lines of structural annotations, were copied into a new modified.gff file. This was then used as input for eggNOG to see if this would give me a decorated gff file containing both structural and functional annotations. 
 
 
 
