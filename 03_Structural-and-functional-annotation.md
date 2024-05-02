@@ -6,7 +6,9 @@ Input: Fasta file with masked assembly along with all 8 Illumina RNAseq Fastq fi
 
 Output: Sorted and indexed bam.bai files containing the mapped, sorted and indexed RNA reads. 
 
-Samtools flagstat was then used to see how many of the RNA reads got mapped to the assembly, this showed that 100% of the reads were mapped to the assembly.
+Samtools flagstat was then used to see how many of the RNA reads got mapped to the assembly, this showed that 100% of the reads were mapped to the assembly using the following command:
+
+    samtools flagstat -@ 2 /proj/uppmax2024-2-7/nobackup/work/denise_paper4_bam_files/star_mapping/SRR6040092_Aligned.sortedByCoord.out.bam > /domus/h1/dera0219/project_paper4/03_func_struc_annotation/star_mapping/flagstat_quality_check_post_star_result.txt
 
 * BRAKER
 
