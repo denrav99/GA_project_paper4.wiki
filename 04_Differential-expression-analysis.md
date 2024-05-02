@@ -8,7 +8,7 @@ Output: One txt file for each RNA sample containing all of the exons found by BR
 
 * DESeq2 
 
-The R package DESeq2 was used for the differential expression analysis and generation of plots. The difference in expression of genes in the samples were analyzed for both the conditions cultivar and tissue type.. 
+The R package DESeq2 was used for the differential expression analysis and generation of plots. The difference in expression of genes in the samples were analyzed for both the conditions cultivar and tissue type. 
 
 ![PCA_tissue](https://github.com/denrav99/GA_project_paper4/assets/143640779/e68c2435-4f71-4fea-a0b5-7580ffe28444)
 
