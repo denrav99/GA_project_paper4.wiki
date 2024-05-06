@@ -26,7 +26,7 @@ Figure 9. Vulcano plot of tissue design of differential expression analysis.
 
 ![Volcanoplot_tissue](https://github.com/denrav99/GA_project_paper4/assets/143640779/d4d7979f-f888-497c-a73a-0306f473e4a8)
 
-The vulcano plot shows the LogFold value on the x-axis and the adjusted p-value on the y-axis which tells us if there is a significant difference in expression of individual genes (either lower or higher expression) and if the difference is significant. This plot shows us that there seem to be differences in expression in both directions between fruit and non-fruit samples. Some genes have significantly lower expression and some significantly higher. 
+The vulcano plot shows the LogFold value on the x-axis and the adjusted p-value on the y-axis which tells us if there is a significant difference in expression of individual genes (either lower or higher expression) and if the difference is significant. This plot shows us that there seem to be differences in expression in both directions between fruit and non-fruit samples. Some genes have significantly lower expression and some significantly higher along with some genes that fall under the dotted line indicating the log value of the significance threshold. 
 
 Figure 10. PCA plot of cultivar design of differential expression analysis.
 
@@ -34,11 +34,15 @@ Figure 10. PCA plot of cultivar design of differential expression analysis.
 
 Figure 11. Heatmap of cultivar design of differential expression analysis.
 
+In this PCA plot we can see that there seem to be no clear separation between fruit and non-fruit samples.
+
 ![Heatmap_cultivar](https://github.com/denrav99/GA_project_paper4/assets/143640779/1a5c890c-e495-4c93-ac67-8a58a72e8abd)
+
+This heatmap of gene expression shows a separation of the samples. However I do not believe that this separation is the result of the samples coming from different cultivars. This is because all samples from cultivar Monthong are also non-fruit samples and all Musang King samples are fruit samples. This fact makes it hard to judge just from this plot if there is any difference in gene expression based on the cultivar condition. 
 
 Figure 12. Vulcano plot of caultivar design of differential expression analysis.
 
 ![Volcaoplot_Cultivar](https://github.com/denrav99/GA_project_paper4/assets/143640779/d5f105ef-5795-4b39-98c6-dec9be1e7b22)
 
-
+The Vulcano plot seem to show that there seem to be more genes that are more highly expressed based on different cultivars as opposed to genes have lower expression levels. 
 
