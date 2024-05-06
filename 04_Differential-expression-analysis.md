@@ -20,7 +20,7 @@ Figure 8. Heatmap of tissue design of differential expression analysis.
 
 ![Hetmap_tissue_correct](https://github.com/denrav99/GA_project_paper4/assets/143640779/f2cf507f-69c6-4cc2-896b-88936064adb6)
 
-In this heatmap of the tissue design we can clearly see a difference in gene expression between fruit and non-fruit samples which confirms what the PCA showed. It seems that non-fruit samples have high expression levels of g3242 and g3052 and low expression levels for the remaining genes. For fruit samples the vice versa seem to be indicated. 
+In this heatmap of the tissue design we can clearly see a difference in gene expression between fruit and non-fruit samples which confirms what the PCA showed. It seems that non-fruit samples have high expression levels of g3242 and g3052 and low expression levels for the remaining genes. For fruit samples the vice versa seem to be indicated. This plot is only generated for the to 10 differentially expressed genes based on the logfold values. 
 
 Figure 9. Vulcano plot of tissue design of differential expression analysis. 
 
@@ -38,7 +38,7 @@ In this PCA plot we can see that there seem to be no clear separation between fr
 
 ![Heatmap_cultivar](https://github.com/denrav99/GA_project_paper4/assets/143640779/1a5c890c-e495-4c93-ac67-8a58a72e8abd)
 
-This heatmap of gene expression shows a separation of the samples. However I do not believe that this separation is the result of the samples coming from different cultivars. This is because all samples from cultivar Monthong are also non-fruit samples and all Musang King samples are fruit samples. This fact makes it hard to judge just from this plot if there is any difference in gene expression based on the cultivar condition. 
+This heatmap of gene expression shows a separation of the samples. However I do not believe that this separation is the result of the samples coming from different cultivars. This is because all samples from cultivar Monthong are also non-fruit samples and all Musang King samples are fruit samples. This fact makes it hard to judge just from this plot if there is any difference in gene expression based on the cultivar condition. This plot is only generated for the to 10 differentially expressed genes based on the logfold values.
 
 Figure 12. Vulcano plot of caultivar design of differential expression analysis.
 
