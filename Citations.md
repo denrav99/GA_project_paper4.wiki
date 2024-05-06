@@ -20,3 +20,12 @@ J Jensen, Christian von Mering, Peer Bork Nucleic Acids Res. 2019 Jan 8;
 
 Putri et al. Analysing high-throughput sequencing data in Python with HTSeq 2.0. Bioinformatics, btac166, https://doi.org/10.1093/bioinformatics/btac166 (2022).
 
+Li H. (2013) Aligning sequence reads, clone sequences and assembly contigs with BWA-MEM. [arXiv:1303.3997v2](http://arxiv.org/abs/1303.3997) [q-bio.GN].
+
+Mikhail Kolmogorov, Derek M. Bickhart, Bahar Behsaz, Alexey Gurevich, Mikhail Rayko, Sung Bong Shin, Kristen Kuhn, Jeffrey Yuan, Evgeny Polevikov, Timothy P. L. Smith and Pavel A. Pevzner "metaFlye: scalable long-read metagenome assembly using repeat graphs", Nature Methods, 2020 [doi:10.1038/s41592-020-00971-x](https://doi.org/10.1038/s41592-020-00971-x)
+
+Alexey Gurevich, Vladislav Saveliev, Nikolay Vyahhi and Glenn Tesler,
+QUAST: quality assessment tool for genome assemblies,
+Bioinformatics (2013) 29 (8): 1072-1075. doi: 10.1093/bioinformatics/btt086
+First published online: February 19, 2013
+
