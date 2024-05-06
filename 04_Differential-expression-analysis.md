@@ -8,17 +8,35 @@ Output: One txt file for each RNA sample containing all of the exons found by BR
 
 * DESeq2 
 
-The R package DESeq2 was used for the differential expression analysis and generation of plots. The difference in expression of genes in the samples were analyzed for both the conditions cultivar and tissue type. 
+The R package DESeq2 was used for the differential expression analysis and generation of plots. The difference in expression of genes in the samples were analyzed for both the conditions cultivar and tissue-type. 
+
+Figure 7. PCA plot of tissue design of differential expression analysis.
 
 ![PCA_tissue](https://github.com/denrav99/GA_project_paper4/assets/143640779/e68c2435-4f71-4fea-a0b5-7580ffe28444)
 
+This PCA plot shows the separation between the samples based on what tissue-type they were sampled from(aril, leaf, root, stem). Along PCA1 we can clearly see a separation between the sample of aril type from leaf, root and stem. This separation contributes to 75% of the total variation between the samples indicating that this separation is substantial. 
+
+Figure 8. Heatmap of tissue design of differential expression analysis.
+
 ![Hetmap_tissue_correct](https://github.com/denrav99/GA_project_paper4/assets/143640779/f2cf507f-69c6-4cc2-896b-88936064adb6)
+
+In this heatmap of the tissue design we can clearly see a difference in gene expression between fruit and non-fruit samples which confirms what the PCA showed. It seems that non-fruit samples have high expression levels of g3242 and g3052 and low expression levels for the remaining genes. For fruit samples the vice versa seem to be indicated. 
+
+Figure 9. Vulcano plot of tissue design of differential expression analysis. 
 
 ![Volcanoplot_tissue](https://github.com/denrav99/GA_project_paper4/assets/143640779/d4d7979f-f888-497c-a73a-0306f473e4a8)
 
+The vulcano plot shows the LogFold value on the x-axis and the adjusted p-value on the y-axis which tells us if there is a significant difference in expression of individual genes (either lower or higher expression) and if the difference is significant. This plot shows us that there seem to be differences in expression in both directions between fruit and non-fruit samples. Some genes have significantly lower expression and some significantly higher. 
+
+Figure 10. PCA plot of cultivar design of differential expression analysis.
+
 ![PCA_cultivar](https://github.com/denrav99/GA_project_paper4/assets/143640779/4e400a7f-f171-4844-9add-8b170073c2be)
 
+Figure 11. Heatmap of cultivar design of differential expression analysis.
+
 ![Heatmap_cultivar](https://github.com/denrav99/GA_project_paper4/assets/143640779/1a5c890c-e495-4c93-ac67-8a58a72e8abd)
+
+Figure 12. Vulcano plot of caultivar design of differential expression analysis.
 
 ![Volcaoplot_Cultivar](https://github.com/denrav99/GA_project_paper4/assets/143640779/d5f105ef-5795-4b39-98c6-dec9be1e7b22)
 
