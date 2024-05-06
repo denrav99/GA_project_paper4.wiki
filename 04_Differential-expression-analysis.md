@@ -24,7 +24,9 @@ Figure 9. Heatmap of tissue design of differential expression analysis.
 
 ![Hetmap_tissue_correct](https://github.com/denrav99/GA_project_paper4/assets/143640779/f2cf507f-69c6-4cc2-896b-88936064adb6)
 
-In this heatmap of the tissue design we can clearly see a difference in gene expression between fruit and non-fruit samples which confirms what the PCA showed. It seems that non-fruit samples have high expression levels of g3242 and g3052 and low expression levels for the remaining genes. For fruit samples the vice versa seem to be indicated. This plot is only generated for the to 10 differentially expressed genes based on the logfold values. 
+In this heatmap of the tissue design we can clearly see a difference in gene expression between fruit and non-fruit samples which confirms what the PCA showed. It seems that non-fruit samples have high expression levels of g3242 and g3052 and low expression levels for the remaining genes. For fruit samples the vice versa seem to be indicated. This plot is only generated for the to 10 differentially expressed genes based on the rlog values. 
+
+It seems as if though the non-fruit samples have higher expression levels for transcription factors than the fruit samples. Dehydration responsive element binding proteins (DBPs) and transcription factors from the protein family WRKY are proteins involved in enhancing plant tolerance to biotic and abiotic stresses. 
 
 Figure 10. Vulcano plot of tissue design of differential expression analysis. 
 
