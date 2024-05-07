@@ -40,9 +40,9 @@ Figure 11. PCA plot of cultivar design of differential expression analysis.
 
 ![PCA_cultivar](https://github.com/denrav99/GA_project_paper4/assets/143640779/4e400a7f-f171-4844-9add-8b170073c2be)
 
-Figure 12. Heatmap of cultivar design of differential expression analysis.
+In this PCA plot we can see that there seem to be no clear separation between samples from different cultivars.
 
-In this PCA plot we can see that there seem to be no clear separation between fruit and non-fruit samples.
+Figure 12. Heatmap of cultivar design of differential expression analysis.
 
 ![Heatmap_cultivar](https://github.com/denrav99/GA_project_paper4/assets/143640779/1a5c890c-e495-4c93-ac67-8a58a72e8abd)
 
