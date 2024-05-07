@@ -52,5 +52,5 @@ Figure 13. Vulcano plot of cultivar design of differential expression analysis.
 
 ![Volcano_plot_cultivar_correct](https://github.com/denrav99/GA_project_paper4/assets/143640779/7ae036e7-e905-4556-b6bf-da8d2afa9a3d)
 
-In this volcano plot of the tissue design all non-fruit samples were excluded in the differential expression analysis for the purpose of balancing the experimental design so that the differences in Log2Fold values we see are in fact due to the different cultivars and not due to the samples coming from fruit or non-fruit tissue. 
+In this volcano plot of the tissue design all non-fruit samples were excluded in the differential expression analysis for the purpose of balancing the experimental design so that the differences in Log2Fold values we see are in fact due to the different cultivars and not due to the samples coming from fruit or non-fruit tissue. In this plot we can see that some genes have different expression levels in both directions over the significance level indicated by the dotted line. However not as many as for the tissue design. This indicated that there seem to be bigger differences in gene expression between different tissues of the fruit than between the different cultivars.
 
