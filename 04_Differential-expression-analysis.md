@@ -50,7 +50,7 @@ This heatmap of gene expression shows a separation of the samples. However I do 
 
 Figure 13. Vulcano plot of cultivar design of differential expression analysis.
 
-![Volcaoplot_Cultivar](https://github.com/denrav99/GA_project_paper4/assets/143640779/49f82f5e-9a43-41ab-abaa-e27b0e16e471)
+![Volcano_plot_cultivar_correct](https://github.com/denrav99/GA_project_paper4/assets/143640779/7ae036e7-e905-4556-b6bf-da8d2afa9a3d)
 
-The Vulcano plot seem to show that there seem to be more genes that are more highly expressed based on different cultivars as opposed to genes have lower expression levels. 
+In this volcano plot of the tissue design all non-fruit samples were excluded in the differential expression analysis for the purpose of balancing the experimental design so that the differences in Log2Fold values we see are in fact due to the different cultivars and not due to the samples coming from fruit or non-fruit tissue. 
 
