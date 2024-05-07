@@ -48,3 +48,8 @@ Figure 12. Vulcano plot of cultivar design of differential expression analysis.
 
 In this volcano plot of the tissue design all non-fruit samples were excluded in the differential expression analysis for the purpose of balancing the experimental design so that the differences in Log2Fold values we see are in fact due to the different cultivars and not due to the samples coming from fruit or non-fruit tissue. In this plot we can see that some genes have different expression levels in both directions over the significance level indicated by the dotted line. However not as many as for the tissue design. This indicated that there seem to be bigger differences in gene expression between different tissues of the fruit than between the different cultivars.
 
+#### Conclusions
+From this replication of a subset of the original experiment conducted by Bin Tean et al. I could not confirm any differences in gene expression between different tissue types or different cultivar of the Durian fruit for genes associated to the aroma of the fruit. 
+
+I could however show that there seem to be a substantial difference in gene expressions generally between fruit vs. non-fruit parts of the Durian fruit. I could also show that it seems that the Monthong cultivar displays less biological variation within them than what the Musang King cultivar shows. 
+
