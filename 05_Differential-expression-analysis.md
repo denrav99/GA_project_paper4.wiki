@@ -18,13 +18,13 @@ Figure 8. PCA plot post differential expression analysis.
 
 ![PCA_plot_correct](https://github.com/denrav99/GA_project_paper4/assets/143640779/12a98e58-b995-43b8-b131-f0e5d3c4a250)
 
-This PCA plot shows the separation between the samples based on what tissue-type they were sampled from(aril, leaf, root, stem), as well as the different cultivars. Along PCA1 we can clearly see a separation between the samples of aril type from leaf, root and stem. This separation contributes to 75% of the total variation between the samples indicating that this separation is substantial. We can also see that the Monthong samples seem to be very close to each other in the plots whilst the Musang King samples are more dispersed. This could indicate that the Monthong cultivar has less biological variation than the Musang King cultivar. 
+This PCA plot shows the separation between the samples based on what tissue-type they were sampled from(aril, leaf, root, stem), as well as the different cultivars. Along PC1 we can clearly see a separation between the samples of aril type from leaf, root and stem. This separation contributes to 75% of the total variation between the samples indicating that this separation is substantial. We can also see that the Monthong samples seem to be very close to each other in the plots whilst the Musang King samples are more dispersed. This could indicate that the Monthong cultivar has less biological variation than the Musang King cultivar. 
 
 Figure 9. Heatmap of tissue design of differential expression analysis.
 
 ![Heatmap_tissue_correct_names](https://github.com/denrav99/GA_project_paper4/assets/143640779/6b1b1e9f-d96e-4bf7-a653-55ef3be2abaa)
 
-In this heatmap of the tissue design we can clearly see a difference in gene expression between fruit and non-fruit samples which confirms what the PCA showed. It seems that non-fruit samples have high expression levels of g3242 and g3052 and low expression levels for the remaining genes. For fruit samples the vice versa seem to be indicated. This plot is only generated for the to 10 differentially expressed genes based on the rlog values. 
+In this heatmap of the tissue design we can clearly see a difference in gene expression between fruit and non-fruit samples which confirms what the PCA showed. It seems that non-fruit samples have high expression levels of g3242 and g3052 and low expression levels for the remaining genes. For fruit samples the vice versa seem to be indicated. This plot is only generated for the to 10 differentially expressed genes based on the rlog values (see figure 7). 
 
 It seems as if though the non-fruit samples have higher expression levels for transcription factors than the fruit samples. Dehydration responsive element binding proteins (DBPs) and transcription factors from the protein family WRKY are proteins involved in enhancing plant tolerance to biotic and abiotic stresses. 
 
