@@ -10,15 +10,15 @@ Durian is a south east asian fruit with high economic value to asian countries. 
 ## Methods to answer questions
 * Read quality check
 
-* Reads preprocessing: 
+* Reads preprocessing 
 
 * Genome Assembly  
 
-* Assembly quality assessment. 
+* Assembly quality assessment 
 
 * Genome Annotation
 
-* Transcriptome Analysis/Differential expression
+* Transcriptome Analysis/Differential expression analysis
 
 ## Projectplan and deadlines
 ![Skärmavbild 2024-03-27 kl  15 07 36](https://github.com/denrav99/GA_project_paper4/assets/143640779/72edf469-87a6-4c8a-af21-ce1631bb4f38)
